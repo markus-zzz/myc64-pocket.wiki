@@ -1,0 +1,23 @@
+# List of PRGs working with current release of MyC64
+
+As the core is still under development the user will find that there are `.prg` files that do not load up correctly. On the other hand there are also quite a few that do load up and are playable. Let's help each other out and try maintain a list of those that are known good!
+
+## From OneLoad64
+
+The following is a list of known working `.prg` files from the `OneLoad64-Games-Collection-v5.7z` directory `AlternativeFormats/PRGs/Crunched/`. 
+
+| md5sum                          | PRG |
+|---------------------------------|-----|
+|184ad7f42086f8dff623acecb8f10d2e | Bubble Bobble.prg |
+|26e98b893b719a5344a3022eb80c575a | Cybernoid.prg |
+|e84b321223ed014df475e04bcfa3391d | Cybernoid II.prg |
+|da60b63e9e5b826e4bd564d2cf8e4bfb | Donkey Kong Junior (Mr. SID - 2014).prg |
+|076f0a09184431a9ae6ea952ece60570 | Great Giana Sisters, The.prg |
+|ae9db98cea64273745ee7ac3d94799ab | Monty on the Run.prg |
+|836b1449dab93ea7ea392b74e77fcc62 | Nebulus.prg |
+|c3bcb21a96417f0264a6fd893be6ec1c | Runn 'n' Gunn (Carleton Handley - 2021).prg |
+
+## Other sources
+
+| md5sum                          | PRG |
+|---------------------------------|-----|
