@@ -1,11 +1,44 @@
-Note: This guide is Work In Proggress.
-Currently does not include Docked / External Keyboard controls
+> [!NOTE]
+> This guide is Work In Progress.
+> Currently it does not include info about Docked / External Keyboard controls as I don't own a dock.
 
 
-# Getting Started:
+# How to load and run .PRG rom files:
 
-## C64 Core Controls:
-Note: these controls covers the Analogue Pocket and C64 core menus, for in-game controls please refer to [LINK TO IN-GAME CONTROLS]
+<details>
+  <summary>Index:</summary>
+
+1. [Prerequisites](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#prerequisites)
+
+2. [C64 Core Controls](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#c64-core-controls)
+
+2,5. [Analogue Pocket controls visualised](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#analogue-pocket-controls-visualized)
+
+3. [Loading and running .PRG rom files on Analogue Pocket](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#Loading-and-running-.prg-rom-files-on-analogue-pocket)
+
+3,5. [All steps visualised](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#all-steps-visualized)
+ 
+4. [TO BE ADDED! Loading .PRG rom files using a dock and external keyboard](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#docked--external-keyboard-controls)
+
+</details>
+
+
+***
+
+
+## Prerequisites:
+This guide assumes the following:
+* Have [MyC64 for Analogue Pocket](https://github.com/markus-zzz/myc64-pocket/releases/tag/v0.1.0) installed as described in [README.md](https://github.com/markus-zzz/myc64-pocket#setup) 
+(Alternatively, you can also use [Pupdate](https://github.com/mattpannella/pupdate/releases) to have it installed and ready to go automatically)  * Have at least one .PRG rom file in your SDCardDrive:\Assets\c64\common folder.
+
+
+***
+
+
+## MyC64 for Analogue Pocket Core Controls:
+> [!NOTE]
+> These controls covers the Analogue Pocket and C64 core menus, for in-game controls please refer to [LINK TO IN-GAME CONTROLS]
+
 ### Analogue Pocket Controls (no dock or keyboard)
 
 Front side:
@@ -23,8 +56,10 @@ Back side:
 |🟥 R Shoulder-button            | Moves one tab right in OSD menu | Not Used
 |🟦 L Shoulder-button            | Moves one tab left in OSD menu | Not Used
 
+### Analogue Pocket Controls visualized:
 <details>
-  <summary>Analogue Pocket Controls visualized:</summary>
+  <summary>Expand:</summary>
+
 Front controls:
 
 ![Front](https://github.com/markus-zzz/myc64-pocket/assets/64440112/d3c04bd5-b901-4d23-a539-422567bab813)
@@ -35,23 +70,35 @@ Back controls:
 
 </details>
 
-### Loading .prg rom files
-This step assumes you have the core and system files installed as described in [the main readme](https://github.com/markus-zzz/myc64-pocket#setup) ( you can also use [Pupdate](https://github.com/mattpannella/pupdate/releases) to have it done automatically ) and that you have at least 1 .prg rom file in your assets/common folder. i will be using Bubble Bobble as an example for the visual guide.
 
-0. Start the core
+***
+
+
+## Loading .PRG rom files on Analogue Pocket
+
 1. Press ⬜ Analogue button to open the Openfpga settings menu
+
 2. Use the 🟧 Directional pad to select "Core Settings" and confirm with 🟩 Confirm button
+
 3. 🟧 Navigate to "Load PRG Slot #0" and 🟩 Confirm
+
 4. 🟧 Navigate to the PRG file you want to load and 🟩 Confirm
+
 5. Exit the Analogue settings menu by pressing ⬜ Analogue button or 🟪 Back/Cancel button
+
 6. Press the 🟨 Select button to open the OSD Menu
-7. Press the 🟥 R button or 🟦 L button to change to the [PRGS] tab, it should show the path to the PRG selected in step 4, if it doesn't, start again from step 1.
+
+7. Press the 🟥 R button or 🟦 L button to change to the [PRGS] tab, it should show the path to the PRG selected in step 4, if it doesn't, start again from step
+
 8. Press 🟩 Confirm to inject the PRG and then press 🟥 R button or 🟦 L button to change back to the [Keyobard] tab
+
 9. Use the 🟧 Directional pad to move the cursor over the keyboard to select the letters "R" "U" "N", pressing 🟩 Confirm to type each letter into the C64 prompt
+
 10. 🟧 Navigate the cursor over the [RET] key and press 🟩 Confirm to start loading the game.
 
+### All steps visualized:
 <details>
-  <summary>Visualized guide:</summary>
+  <summary>Expand:</summary>
 
 1.
 
@@ -100,19 +147,29 @@ Success
 
 </details>
 
-### Note:
-If the game starts immediately on step 8, make sure you're using crunched PRG files. 
-Even if the game seems to start fine, you can get glitches/errors in sound and graphics, and the game can spontaneously crash.
+
+
+
+> [!CAUTION]
+> If the game starts immediately on step 8, make sure you're using crunched PRG files. 
+> Even if the game seems to start fine, you can get glitches/errors in sound and graphics, and the game can spontaneously crash.
+
+
+***
 
 
 ## Docked / External Keyboard controls:
-[TO BE ADDED]
+> [!NOTE]
+> To be added
 
 
+***
 
-This core is still in Beta, so not every game will work.
-you can check the [Wiki for confirmed working PRGs](https://github.com/markus-zzz/myc64-pocket/wiki/Working-PRGs).
-the list is very sparse at the moment, so do consider adding to it.
+
+> [!IMPORTANT]
+> This core is still in Beta, so not every game will work.
+> Check the [Wiki](https://github.com/markus-zzz/myc64-pocket/wiki/Working-PRGs) for confirmed working PRGs.
+> the list is very sparse at the moment, so do consider adding to it.
 
 
 
