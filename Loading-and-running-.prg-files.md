@@ -52,27 +52,49 @@ This step assumes you have the core and system files installed as described in [
 
 <details>
   <summary>Visualized guide:</summary>
+
 1.
+
 ![Step 1](https://github.com/markus-zzz/myc64-pocket/assets/64440112/1c9c76c4-9490-49ae-8e74-ee23a4fc0462)
+
 2.
+
 ![Step 2](https://github.com/markus-zzz/myc64-pocket/assets/64440112/bd6e5daf-3d8b-4401-a909-58822a90db35)
+
 3.
+
 ![Step 3](https://github.com/markus-zzz/myc64-pocket/assets/64440112/15e48069-f5b3-4ff8-90ed-4017de24c666)
+
 4.
+
 ![Step 4](https://github.com/markus-zzz/myc64-pocket/assets/64440112/d3caee47-7438-4a70-92f9-d31c34b8a470)
+
 5.
+
 ![Step 5](https://github.com/markus-zzz/myc64-pocket/assets/64440112/c8f3b9d8-edb8-475d-8dac-b16e9b016fc3)
+
 6.
+
 ![Step 6](https://github.com/markus-zzz/myc64-pocket/assets/64440112/45271b70-168f-4f9a-8719-6b98d537c515)
+
 7.
+
 ![Step 7](https://github.com/markus-zzz/myc64-pocket/assets/64440112/9e356608-437e-44ae-beea-34d5555ca9c6)
+
 8.
+
 ![Step 8](https://github.com/markus-zzz/myc64-pocket/assets/64440112/9abb50bd-e622-4894-86be-6dd4ed8755b3)
+
 9.
+
 ![Step 9](https://github.com/markus-zzz/myc64-pocket/assets/64440112/5905c316-5644-41d0-90e7-5f8029b57a6e)
+
 10.
+
 ![Step 10](https://github.com/markus-zzz/myc64-pocket/assets/64440112/5ab28c9e-c959-462d-bc45-05210858246b)
+
 Success
+
 ![Success](https://github.com/markus-zzz/myc64-pocket/assets/64440112/76e1013d-b582-475e-916d-3c022867fe54)
 
 
