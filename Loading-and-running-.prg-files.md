@@ -28,8 +28,13 @@
 
 ## Prerequisites:
 This guide assumes the following:
-* Have [MyC64 for Analogue Pocket](https://github.com/markus-zzz/myc64-pocket/releases/tag/v0.1.0) installed as described in [README.md](https://github.com/markus-zzz/myc64-pocket#setup) 
-(Alternatively, you can also use [Pupdate](https://github.com/mattpannella/pupdate/releases) to have it installed and ready to go automatically)  * Have at least one .PRG rom file in your SDCardDrive:\Assets\c64\common folder.
+
+* Have [MyC64 for Analogue Pocket](https://github.com/markus-zzz/myc64-pocket/releases/tag/v0.1.0) installed as described in [README.md](https://github.com/markus-zzz/myc64-pocket#setup)
+
+> [!TIP]
+> Alternatively, you can use [Pupdate](https://github.com/mattpannella/pupdate/releases) to have it installed and ready to go automatically)  
+
+* Have at least one .PRG rom file in your SDCardDrive:\Assets\c64\common folder.
 
 
 ***
