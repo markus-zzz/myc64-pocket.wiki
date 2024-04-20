@@ -40,10 +40,10 @@ This guide assumes the following:
 > [!TIP]
 > Alternatively, you can use [Pupdate](https://github.com/mattpannella/pupdate/releases) to have it installed and ready to go automatically)  
 
-* Have at least one "Crunched" .PRG rom file in your SDCardDrive:\Assets\c64\common folder.
+* Have at least one "Crunched" `.PRG` rom file in your `SDCardDrive:\Assets\c64\common` folder.
 
 > [!TIP]
-> The OneLoad64-Games-Collection-v5.7z archive contains a collection of "Crunched" .PRG rom files (located in the AlternativeFormats\PRGs\Crunched subfolders in that archive
+> The `OneLoad64-Games-Collection-v5.7z` archive contains a collection of "Crunched" `.PRG` rom files (located in the `AlternativeFormats\PRGs\Crunched` subfolders in that archive
 
 
 
@@ -89,7 +89,7 @@ Back controls:
 ***
 
 
-## Loading .PRG rom files on Analogue Pocket
+## Loading `.PRG` rom files on Analogue Pocket
 
 1. Press the ⬜ [Analogue] button to open the Openfpga settings menu
 
@@ -182,9 +182,9 @@ Success
 
 If the game starts immediately on step 8, that would be an indication that you're using "un-crunched" .PRG files, as they will replace the entire contents of system RAM, which is not supported.
 
-Normally, .PRG files won't immediately start when you inject them in step 8, but the un-crunched .PRG files from the OneLoad64-Games-Collection-v5.7z archive can.
+Normally, .PRG files won't immediately start when you inject them in step 8, but the un-crunched `.PRG` files from the `OneLoad64-Games-Collection-v5.7z` archive can.
 
-This is however easily fixed by clearing out the contents of the SDCARD:\assets\c64\common folder and replacing it with the "Crunched" .PRG files from the "AlternativeFormats\PRGs\Crunched" folder located in the OneLoad64-Games-Collection-v5.7z archive instead.
+This is however easily fixed by clearing out the contents of the `SDCARD:\assets\c64\common` folder and replacing it with the "Crunched" .PRG files from the `AlternativeFormats\PRGs\Crunched` folder located in the `OneLoad64-Games-Collection-v5.7z` archive instead.
 
 > [!CAUTION]
 > Even if the game seems to start and even run fine, you can still get  glitches/errors more severe than usual, and/or the game can spontaneously crash.
@@ -270,8 +270,8 @@ To remedy this, copy the code below into notepad, and save it as a .bat file or 
 > [!NOTE]
 > This batch file will create a folder for each number (0-9) and letter (A-Z) and then automatically move **all** files (even itself) from the same folder you run it from into their respective subfolders based on the first character of the filenames.
 
-
-`@echo off
+```
+@echo off
 MD A B C D E F G H I J K L M N O P Q R S T U V W X Y Z 0 1 2 3 4 5 6 7 8 9
 
 @ECHO ON
@@ -284,7 +284,8 @@ SET DestNumDir=%cd%\#
 
 FOR %%A IN %Letters% DO MOVE "%SourceDir%\%%~A*.*" "%DestLetterDir%\%%~A\"
 FOR %%B IN %Numbers% DO MOVE "%SourceDir%\%%~B*.*" "%DestNumDir%\"
-GOTO EOF`
+GOTO EOF
+```
 
 Put the newly created bat file in the same folder as the PRG files and run it as administrator.
 
