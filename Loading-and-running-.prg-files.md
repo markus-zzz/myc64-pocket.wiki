@@ -10,11 +10,11 @@
 
  1. [Prerequisites](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#prerequisites)
 
- 2. [C64 Core Controls](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#c64-core-controls)
+ 2. [C64 Core Controls](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#myc64-for-analogue-pocket-core-controls)
 
 2,5. [Analogue Pocket controls visualised](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#analogue-pocket-controls-visualized)
 
- 3. [Loading and running .PRG rom files on Analogue Pocket](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#Loading-and-running-.prg-rom-files-on-analogue-pocket)
+ 3. [Loading and running .PRG rom files on Analogue Pocket](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#loading-prg-rom-files-on-analogue-pocket)
 
 3,5. [All steps visualised](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#all-steps-visualized)
  
@@ -107,7 +107,7 @@ Back controls:
 
 8. Press 🟩 [Confirm] to inject the PRG and then Press the 🟥 [R] shoulder button or 🟦 [L] shoulder button to change back to the "Keyboard" tab
 > [!CAUTION]
-> The PRG should *not* start immediately when you press 🟩 [Confirm] to inject it, if it does, [check HERE before continuing](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#inportant-information-and-troubleshooting)
+> The PRG should *not* start immediately when you press 🟩 [Confirm] to inject it, if it does, [check HERE before continuing](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#prg-starts-immediately-on-step-8)
 
 9. Use the 🟧 [Directional pad] to move the cursor around the keyboard to select the letters "R" "U" "N", pressing 🟩 [Confirm] to type each letter into the C64 prompt.
 
