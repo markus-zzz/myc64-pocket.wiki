@@ -8,23 +8,23 @@
 <details>
   <summary>Index:</summary>
 
- 1. [Prerequisites](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#prerequisites)
+ 1,0. [Prerequisites](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#prerequisites)
 
- 2. [C64 Core Controls](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#myc64-for-analogue-pocket-core-controls)
+ 2,0. [C64 Core Controls](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#myc64-for-analogue-pocket-core-controls)
 
 2,5. [Analogue Pocket controls visualised](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#analogue-pocket-controls-visualized)
 
- 3. [Loading and running .PRG rom files on Analogue Pocket](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#loading-prg-rom-files-on-analogue-pocket)
+ 3,0. [Loading and running .PRG rom files on Analogue Pocket](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#loading-prg-rom-files-on-analogue-pocket)
 
 3,5. [All steps visualised](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#all-steps-visualized)
  
- 4. [TO BE ADDED! Loading .PRG rom files using a dock and external keyboard](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#docked--external-keyboard-controls)
+ 4,0. [TO BE ADDED! Loading .PRG rom files using a dock and external keyboard](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#docked--external-keyboard-controls)
 
- 5. [Troubleshooting](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#troubleshooting)
+ 5,0. [Troubleshooting](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#troubleshooting)
 
- 6. [Tips](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#tips)
+ 6,0. [Tips](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#tips)
 
- 7. [Important Information](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#important-information)
+ 7,0. [Important Information](https://github.com/markus-zzz/myc64-pocket/wiki/Loading-and-running-.prg-files#important-information)
 
 </details>
 
@@ -38,7 +38,7 @@ This guide assumes the following:
 * Have [MyC64 for Analogue Pocket](https://github.com/markus-zzz/myc64-pocket/releases) installed as described in [README.md](https://github.com/markus-zzz/myc64-pocket#setup)
 
 > [!TIP]
-> Alternatively, you can use [Pupdate](https://github.com/mattpannella/pupdate/releases) to have it installed and ready to go automatically)  
+> Alternatively, you can use [Pupdate](https://github.com/mattpannella/pupdate/releases) or [Pocket-Sync](https://github.com/neil-morrison44/pocket-sync) to have it installed and ready to go automatically)  
 
 * Have at least one "Crunched" `.PRG` rom file in your `SDCardDrive:\Assets\c64\common` folder.
 
@@ -237,9 +237,9 @@ At allocation unit size 32kb, you need 5 "data chunks" of 32kb and size on disk 
 At allocation unit size 128kb, you need only 2 "data chunks" of 128kb ending up wasting 85% or 106kb *per* file, resulting in a size on disk of 500mb, or 180mb of wasted space compared to 32kb allocation unit size
 
 So the smallest possible allocation unit size is the best, right?
-No, not really, a very small allocation unit size impacts the performance as there are a lot more "data chunks" to handle, increasing seek times.
+Normally no, but it depends; a very small allocation unit size can impact the read/write performance as there are a lot more "data chunks" to handle.
 
-Larger allocation unit sizes means less "data chunks" to handle, and therefore faster seek times, but set it too large, you might end up with wasting hundreds of megabytes and even gigabytes of storage space.
+Larger allocation unit sizes means less "data chunks" to handle, and therefore faster read/write times, but set it too large, you might end up with wasting hundreds of megabytes and even gigabytes of storage space.
 
 > [!TIP]
 > You can check the drive properties in windows for the real size of all the files vs what size on disk they actuslly use.
@@ -304,6 +304,7 @@ Put the newly created bat file in the same folder as the PRG files and run it as
 
 > [!IMPORTANT]
 > This core is still in Beta, so not every game will work, and you might experience graphical and audible glitches and/or errors with some game due to some things not being fully implemented in the core yet.
+>
 > Check the [Wiki](https://github.com/markus-zzz/myc64-pocket/wiki/Working-PRGs) for a list of tested and confirmed working PRGs.
 > 
 > The list is very sparse at the moment, so do consider adding to it.
