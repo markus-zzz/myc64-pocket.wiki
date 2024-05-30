@@ -11,6 +11,7 @@ The following is a list of known working `.prg` files from the `OneLoad64-Games-
 |BD88E92F1EEF565A12C3D99AB4303843 | 10th Frame.prg |
 |46109CCA6D5EF547BBD6831B1FEABF15 | 1nvader (Darren Foulds - 2019).prg |
 |0874D877B3B1DBCB83DE927A1B646D9B | 3-D Skramble.prg |
+|9A09D88CD6A892A6D4D749B1ABD4AC87 | 3D Pinball - Pinball Power (J1).prg |
 |184ad7f42086f8dff623acecb8f10d2e | Bubble Bobble.prg |
 |26e98b893b719a5344a3022eb80c575a | Cybernoid.prg |
 |e84b321223ed014df475e04bcfa3391d | Cybernoid II.prg |
