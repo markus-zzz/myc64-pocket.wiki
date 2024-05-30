@@ -8,6 +8,7 @@ The following is a list of known working `.prg` files from the `OneLoad64-Games-
 
 | md5sum                          | PRG |
 |---------------------------------|-----|
+|BD88E92F1EEF565A12C3D99AB4303843 | 10th Frame.prg |
 |184ad7f42086f8dff623acecb8f10d2e | Bubble Bobble.prg |
 |26e98b893b719a5344a3022eb80c575a | Cybernoid.prg |
 |e84b321223ed014df475e04bcfa3391d | Cybernoid II.prg |
