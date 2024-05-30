@@ -14,6 +14,7 @@ The following is a list of known working `.prg` files from the `OneLoad64-Games-
 |9A09D88CD6A892A6D4D749B1ABD4AC87 | 3D Pinball - Pinball Power (J1).prg |
 |1EDD164FFAB8A07EE748CD60BD5BDD7A | 4M Arena (Darro99 & Erazzking - 2021).prg |
 |577DB8B8C81DF8AF291E5B719BAB6C46 | 5th Gear.prg |
+|095027CA14EEA80D8DA594C7AF65EC09 | 720 Degrees.prg |
 |184ad7f42086f8dff623acecb8f10d2e | Bubble Bobble.prg |
 |26e98b893b719a5344a3022eb80c575a | Cybernoid.prg |
 |e84b321223ed014df475e04bcfa3391d | Cybernoid II.prg |
