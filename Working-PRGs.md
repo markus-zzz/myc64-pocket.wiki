@@ -26,6 +26,7 @@ The following is a list of known working `.prg` files from the `OneLoad64-Games-
 |A80F526EEA2FBFAACF7394971C052AD0 | Addicta Ball.prg |
 |EB8FB77B63A8E4D631B75976B0F500E8 | adidas Championship Tie Break (J1).prg |
 |A2E102FEA1357F70036C2820357C9185 | Adrenalin.prg |
+|677D062688DE24CDA95A954A3198B4B7 | BC's Quest For Tires.prg |
 |184ad7f42086f8dff623acecb8f10d2e | Bubble Bobble.prg |
 |5E582FD1A3B89F8E2DF3CA794D7E30CF | Bumping Buggies.prg |
 |26e98b893b719a5344a3022eb80c575a | Cybernoid.prg |
