@@ -21,6 +21,7 @@ The following is a list of known working `.prg` files from the `OneLoad64-Games-
 |77C8A6DD110BD8829A132B5B5A82835B | ACE - Air Combat Emulator.prg |
 |A672025313C0534403BA6298C8FBB20C | Ace 2088.prg |
 |32EE8B9BE0134B204AC4AFB78775860A | Acid Runner.prg |
+|DFC41B2A832E8C39EDC66F5D6841F25D | Action Fighter.prg |
 |184ad7f42086f8dff623acecb8f10d2e | Bubble Bobble.prg |
 |5E582FD1A3B89F8E2DF3CA794D7E30CF | Bumping Buggies.prg |
 |26e98b893b719a5344a3022eb80c575a | Cybernoid.prg |
