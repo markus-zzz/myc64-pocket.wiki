@@ -19,6 +19,7 @@ The following is a list of known working `.prg` files from the `OneLoad64-Games-
 |42C850BBAB424D503E15AF18D3DE114E | Abu Simbel Profanation (Equinoxe - 2017).prg
 |03125260977FBA09055FDA987AA54BB3 | Abyss.prg |
 |77C8A6DD110BD8829A132B5B5A82835B | ACE - Air Combat Emulator.prg |
+|A672025313C0534403BA6298C8FBB20C | Ace 2088.prg |
 |184ad7f42086f8dff623acecb8f10d2e | Bubble Bobble.prg |
 |5E582FD1A3B89F8E2DF3CA794D7E30CF | Bumping Buggies.prg |
 |26e98b893b719a5344a3022eb80c575a | Cybernoid.prg |
