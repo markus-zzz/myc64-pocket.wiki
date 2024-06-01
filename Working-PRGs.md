@@ -17,12 +17,14 @@ The following is a list of known working `.prg` files from the `OneLoad64-Games-
 |095027CA14EEA80D8DA594C7AF65EC09 | 720 Degrees.prg |
 |60BCF9778021DD23B551A43F507049E9 | Aardvark.prg |
 |184ad7f42086f8dff623acecb8f10d2e | Bubble Bobble.prg |
+|5E582FD1A3B89F8E2DF3CA794D7E30CF | Bumping Buggies.prg |
 |26e98b893b719a5344a3022eb80c575a | Cybernoid.prg |
 |e84b321223ed014df475e04bcfa3391d | Cybernoid II.prg |
 |da60b63e9e5b826e4bd564d2cf8e4bfb | Donkey Kong Junior (Mr. SID - 2014).prg |
 |076f0a09184431a9ae6ea952ece60570 | Great Giana Sisters, The.prg |
 |ae9db98cea64273745ee7ac3d94799ab | Monty on the Run.prg |
 |836b1449dab93ea7ea392b74e77fcc62 | Nebulus.prg |
+|3C5C6C6A901F174069FB2FE16DCA3F45 | Paperboy.prg |
 |c3bcb21a96417f0264a6fd893be6ec1c | Runn 'n' Gunn (Carleton Handley - 2021).prg |
 
 ## Other sources
