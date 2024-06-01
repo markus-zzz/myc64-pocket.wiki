@@ -23,6 +23,7 @@ The following is a list of known working `.prg` files from the `OneLoad64-Games-
 |32EE8B9BE0134B204AC4AFB78775860A | Acid Runner.prg |
 |DFC41B2A832E8C39EDC66F5D6841F25D | Action Fighter.prg |
 |A0D10CC0CB32DE2D4AD23F33A0D68E9A | Actionauts.prg |
+|A80F526EEA2FBFAACF7394971C052AD0 | Addicta Ball.prg |
 |184ad7f42086f8dff623acecb8f10d2e | Bubble Bobble.prg |
 |5E582FD1A3B89F8E2DF3CA794D7E30CF | Bumping Buggies.prg |
 |26e98b893b719a5344a3022eb80c575a | Cybernoid.prg |
