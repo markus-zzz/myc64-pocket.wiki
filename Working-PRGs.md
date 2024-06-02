@@ -47,7 +47,7 @@ The following are lists of `.prg` files from the `OneLoad64-Games-Collection-v5.
 
 | md5sum                          | PRG | Issue |
 |---------------------------------|-----|-------|
-|736b47736c15f05c71e3f2df0cbe3c29 | Rolling Thunder.prg | [#9](../../issues/9) |
+|736b47736c15f05c71e3f2df0cbe3c29 | Rolling Thunder.prg | [#9](https://github.com/markus-zzz/myc64-pocket/issues/9) |
 
 ## Other sources
 
