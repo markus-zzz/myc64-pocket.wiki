@@ -4,7 +4,9 @@ As the core is still under development the user will find that there are `.prg` 
 
 ## From OneLoad64
 
-The following is a list of known working `.prg` files from the `OneLoad64-Games-Collection-v5.7z` directory `AlternativeFormats/PRGs/Crunched/`. 
+The following are lists of `.prg` files from the `OneLoad64-Games-Collection-v5.7z` directory `AlternativeFormats/PRGs/Crunched/`.
+
+### Confirmed working
 
 | md5sum                          | PRG |
 |---------------------------------|-----|
@@ -37,6 +39,15 @@ The following is a list of known working `.prg` files from the `OneLoad64-Games-
 |836b1449dab93ea7ea392b74e77fcc62 | Nebulus.prg |
 |3C5C6C6A901F174069FB2FE16DCA3F45 | Paperboy.prg |
 |c3bcb21a96417f0264a6fd893be6ec1c | Runn 'n' Gunn (Carleton Handley - 2021).prg |
+
+### Confirmed non-working
+
+> [!NOTE]
+> There can be many reasons for a `.prg` to be considered non-working (graphical glitches, audio glitches, crashes, etc). If there is something substantial to it then file an issue and link it here otherwise otherwise simply writing some short description in the *Issue* column should be fine.
+
+| md5sum                          | PRG | Issue |
+|---------------------------------|-----|-------|
+|736b47736c15f05c71e3f2df0cbe3c29 | Rolling Thunder.prg | [#9](../../issues/9) |
 
 ## Other sources
 
