@@ -43,7 +43,7 @@ The following are lists of `.prg` files from the `OneLoad64-Games-Collection-v5.
 ### Confirmed non-working
 
 > [!NOTE]
-> There can be many reasons for a `.prg` to be considered non-working (graphical glitches, audio glitches, crashes, etc). If there is something substantial to it then file an issue and link it here otherwise otherwise simply writing some short description in the *Issue* column should be fine.
+> There can be many reasons for a `.prg` to be considered non-working (graphical glitches, audio glitches, crashes, etc). If there is something substantial to it then file an issue and link it here, otherwise simply writing some short description in the *Issue* column should be fine.
 
 | md5sum                          | PRG | Issue |
 |---------------------------------|-----|-------|
