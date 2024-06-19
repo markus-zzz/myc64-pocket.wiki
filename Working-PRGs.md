@@ -50,7 +50,7 @@ The following are lists of `.prg` files from the `OneLoad64-Games-Collection-v5.
 
 | md5sum                          | PRG | Issue |
 |---------------------------------|-----|-------|
-
+| 32EE8B9BE0134B204AC4AFB78775860A|Acid Runner.prg| * Corrupted audio (noise on stage loading) <br/> * Corrupted graphics (scrolling logo) <br/> ![20240619_130544](https://github.com/markus-zzz/myc64-pocket/assets/5699208/a5b1aaf3-b079-4baf-aa41-99ded10d2cca)|
 
 
 ## Other sources
