@@ -42,6 +42,8 @@ The following are lists of `.prg` files from the `OneLoad64-Games-Collection-v5.
 |736b47736c15f05c71e3f2df0cbe3c29 | Rolling Thunder.prg |
 |210AAA76D3F6C753DA1DC0F69031285C | 1942 (Music v1).prg |
 |1A72C90F8EC31B7C2134A1FCB6366694 | 1942 (Music v2).prg |
+|55CDE90248E6844EEE9FB53820764EEF | Taz (Arlasoft - 2021).prg |
+|356847529589A1391828C3A5D4165D22 | Tenebra Extended (Haplo - 2022).prg |
 
 ### Confirmed non-working
 
